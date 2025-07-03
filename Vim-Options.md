@@ -24,8 +24,10 @@ Hydra({
       color = 'amaranth',
       invoke_on_body = true,
       hint = {
-         border = 'rounded',
-         position = 'middle'
+         position = 'middle',
+         float_opts = {
+            border = 'rounded'
+         },
       }
    },
    mode = {'n','x'},
